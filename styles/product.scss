@@ -1,0 +1,37 @@
+.product_page_container{
+    width: 100vw;
+    height:auto;
+
+    position: relative;
+    top: 0vh;;
+    left: 0vw;
+    right: 0vw;
+
+    display: flex;
+    flex-direction:column;
+   
+
+    .product_detail_page_container{
+        width: 100vw;
+        height: 100vh;
+    
+        position: relative;
+        //position: absolute;
+
+        display: flex;
+        flex-direction:row;
+
+        @media (max-width:769px) {
+            flex-direction:column;
+
+            width: 100vw;
+            height: 130vh;
+        }
+        @media (max-height:480px) {
+            flex-direction:column;
+
+            width: 100vw;
+            height: 200vh;
+        }
+    }    
+}

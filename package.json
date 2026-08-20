@@ -1,0 +1,25 @@
+{
+	"name": "client",
+	"version": "1.0.0",
+	"description": "next app with apollo client",
+	"main": "index.js",
+	"scripts": {
+		"dev": "next dev",
+		"start": "next start",
+		"build": "next build",
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"author": "nora mokh",
+	"license": "ISC",
+	"dependencies": {
+		"@apollo/client": "^3.7.15",
+		"@apollo/react-hooks": "^4.0.0",
+		"graphql": "^15.8.0",
+		"gsap": "^3.12.1",
+		"js-cookie": "^3.0.5",
+		"next": "^13.4.5",
+		"react": "^18.2.0",
+		"react-dom": "^18.2.0",
+		"sass": "^1.63.4"
+	}
+}
